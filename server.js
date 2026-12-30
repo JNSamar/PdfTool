@@ -409,7 +409,12 @@ async function apiScanCancel(body) {
 
 function hostAllowed(req) {
   const h = String(req.headers.host || "").toLowerCase();
-  return h === `localhost:${PORT}` || h === `127.0.0.1:${PORT}`;
+
+  return (
+    h === `localhost:${PORT}` ||
+    h === `127.0.0.1:${PORT}` ||
+    h === "172.16.0.6"
+  );
 }
 
 // Stops other web sites (or DNS-rebinding tricks) from driving your scanner.
