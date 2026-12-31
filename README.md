@@ -64,4 +64,8 @@ In the Scan tab connect to `127.0.0.1`, **Advanced → Port 9100**.
 | `public/` | The app (`app.js`) and the PDF libraries (`vendor/`), so it works offline. |
 | `extras/mock-scanner.js` | A fake scanner for testing. |
 
-Third-party licences: `public/vendor/LICENSES.txt`.
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
+Third-party libraries bundled in `public/vendor/` and compiled into `public/app.js` retain their own licenses (see [public/vendor/LICENSES.txt](public/vendor/LICENSES.txt) — `pdf-lib` and React are MIT; `pdf.js` is Apache 2.0).
